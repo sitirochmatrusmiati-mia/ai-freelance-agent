@@ -6271,5 +6271,26 @@
     "posted_at": "2026-11-27T13:32:52+00:00",
     "fetched_at": 1795891586,
     "status": "new"
+  },
+  {
+    "task_id": "remoteok-1138257",
+    "source": "remoteok",
+    "source_url": "https://remoteOK.com/remote-jobs/remote-appointment-setter-convertros-1138257",
+    "title": "Appointment Setter",
+    "company": "Convertros",
+    "tags": [
+      "education",
+      "marketing",
+      "sales",
+      "full time",
+      "non tech"
+    ],
+    "salary_min": 0,
+    "salary_max": 0,
+    "location": "remote",
+    "description_snippet": "<p><strong>Start a career in sales with real earning potential!</strong></p><p>The <strong>Remote Appointment Setter</strong> plays a key role in driving growth for Convertrosâ U.S. clients by handling inbound leads, building relationships, and converting interest into action.<",
+    "posted_at": "2026-11-28T08:00:06+00:00",
+    "fetched_at": 1795941205,
+    "status": "new"
   }
 ]
