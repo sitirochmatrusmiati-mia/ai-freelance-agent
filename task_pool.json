@@ -6375,5 +6375,50 @@
     "posted_at": "2026-12-01T10:49:40+00:00",
     "fetched_at": 1796296385,
     "status": "new"
+  },
+  {
+    "task_id": "remoteok-1138497",
+    "source": "remoteok",
+    "source_url": "https://remoteOK.com/remote-jobs/remote-ai-marketer-sermo-1138497",
+    "title": "AI Marketer",
+    "company": "Sermo",
+    "tags": [
+      "marketing",
+      "ai",
+      "ads",
+      "automation engineering",
+      "Growth"
+    ],
+    "salary_min": 130000,
+    "salary_max": 160000,
+    "location": "remote",
+    "description_snippet": "<p>We areÂ looking for a builder who reaches for AI first. Your job is to find where marketing loses time and money to manual, repetitive work and replace it with AI workflows, agents and automations. This is hands-on: you spot the opportunity, build the fix and measure the impac",
+    "posted_at": "2026-12-03T06:18:51+00:00",
+    "fetched_at": 1796370151,
+    "status": "new"
+  },
+  {
+    "task_id": "remoteok-1138477",
+    "source": "remoteok",
+    "source_url": "https://remoteOK.com/remote-jobs/remote-freelance-av-qc-technician-wordbank-1138477",
+    "title": "Freelance AV QC Technician",
+    "company": "Wordbank",
+    "tags": [
+      "sys admin",
+      "technical",
+      "marketing",
+      "design",
+      "video",
+      "finance",
+      "ops",
+      "digital nomad"
+    ],
+    "salary_min": 0,
+    "salary_max": 0,
+    "location": "remote",
+    "description_snippet": "<h3><span>THE ROLE</span></h3><p><span>We are seeking skilled, English-speaking Freelance AV Quality Control Technicians for upcoming projects with one of the worldâs largest streaming platforms. Operating at the level of a Master AV QC Technician, you will ensure promotional m",
+    "posted_at": "2026-12-03T00:00:07+00:00",
+    "fetched_at": 1796370151,
+    "status": "new"
   }
 ]
