@@ -6491,5 +6491,27 @@
     "posted_at": "2026-12-04T00:00:09+00:00",
     "fetched_at": 1796455082,
     "status": "new"
+  },
+  {
+    "task_id": "remoteok-1138582",
+    "source": "remoteok",
+    "source_url": "https://remoteOK.com/remote-jobs/remote-collaborative-physician-mississippi-advantmed-1138582",
+    "title": "Collaborative Physician Mississippi",
+    "company": "Advantmed",
+    "tags": [
+      "infosec",
+      "consulting",
+      "c",
+      "mobile",
+      "medical",
+      "part time"
+    ],
+    "salary_min": 0,
+    "salary_max": 0,
+    "location": "remote",
+    "description_snippet": "<p>About Advantmed</p><p>Advantmed is a leading provider of risk adjustment, quality improvement, and value-based solutions to health plans and providers. We drive market leading performance with integrated technology, service, and program solutions that optimize the risk and qua",
+    "posted_at": "2026-12-05T00:00:07+00:00",
+    "fetched_at": 1796540681,
+    "status": "new"
   }
 ]
