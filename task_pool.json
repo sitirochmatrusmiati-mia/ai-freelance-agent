@@ -6596,5 +6596,35 @@
     "posted_at": "2026-12-06T16:00:20+00:00",
     "fetched_at": 1796679620,
     "status": "new"
+  },
+  {
+    "task_id": "remoteok-1138717",
+    "source": "remoteok",
+    "source_url": "https://remoteOK.com/remote-jobs/remote-client-executive-clarium-1138717",
+    "title": "Client Executive",
+    "company": "Clarium",
+    "tags": [
+      "saas",
+      "sys admin",
+      "consulting",
+      "exec",
+      "customer support",
+      "marketing",
+      "travel",
+      "finance",
+      "c",
+      "senior",
+      "ops",
+      "sales",
+      "medical",
+      "engineer"
+    ],
+    "salary_min": 0,
+    "salary_max": 0,
+    "location": "remote",
+    "description_snippet": "<h2>Why Clarium?</h2><p style=\"min-height:1.5em\">The healthcare industry overspends on its supply chain by over $25B each year, the result of fragmented data, inefficient workflows, and wasted supplies. Clarium is fixing that. Our AI-powered platform, Astra OS, gives hospitals en",
+    "posted_at": "2026-12-07T16:00:06+00:00",
+    "fetched_at": 1796760793,
+    "status": "new"
   }
 ]
