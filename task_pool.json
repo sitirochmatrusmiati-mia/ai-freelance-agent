@@ -6724,5 +6724,60 @@
     "posted_at": "2026-12-08T15:23:45+00:00",
     "fetched_at": 1796848256,
     "status": "new"
+  },
+  {
+    "task_id": "remoteok-1138807",
+    "source": "remoteok",
+    "source_url": "https://remoteOK.com/remote-jobs/remote-affiliate-manager-sales-manager-job-code-179582160868857-coconut-1138807",
+    "title": "ðï¸Affiliate Manager Sales Manager Job Code 179582160868857",
+    "company": "Coconut",
+    "tags": [
+      "dev",
+      "exec",
+      "technical",
+      "customer support",
+      "testing",
+      "marketing",
+      "web dev",
+      "video",
+      "api",
+      "microsoft",
+      "excel",
+      "sales",
+      "medical",
+      "recruiter",
+      "full time",
+      "digital nomad"
+    ],
+    "salary_min": 0,
+    "salary_max": 0,
+    "location": "remote",
+    "description_snippet": "<p>At Coconut ð¥¥, we connect founders and businesses with top-tier remote talent while prioritizing meaningful, reliable partnerships. We believe success happens when everyone wins. Clients achieve their goals, and our virtual professionals find purpose and growth in their work",
+    "posted_at": "2026-12-09T08:00:08+00:00",
+    "fetched_at": 1796894434,
+    "status": "new"
+  },
+  {
+    "task_id": "remoteok-1138786",
+    "source": "remoteok",
+    "source_url": "https://remoteOK.com/remote-jobs/remote-partnerships-manager-deblock-1138786",
+    "title": "Partnerships Manager",
+    "company": "Deblock",
+    "tags": [
+      "exec",
+      "finance",
+      "ruby",
+      "ads",
+      "mobile",
+      "marketing",
+      "golang"
+    ],
+    "salary_min": 0,
+    "salary_max": 0,
+    "location": "remote",
+    "description_snippet": "<p>Deblock is the fastest growing consumer fintech in Europe and is on a mission to give everyone full control of their money. We combine banking-grade compliance with on-chain technology to build a radically better way to save, spend and invest across euros and digital assets.</",
+    "posted_at": "2026-12-09T00:00:17+00:00",
+    "fetched_at": 1796894434,
+    "status": "new"
   }
 ]
