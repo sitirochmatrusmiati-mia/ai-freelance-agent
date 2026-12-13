@@ -6968,5 +6968,30 @@
     "posted_at": "2026-12-10T08:00:48+00:00",
     "fetched_at": 1797021620,
     "status": "new"
+  },
+  {
+    "task_id": "remoteok-1138875",
+    "source": "remoteok",
+    "source_url": "https://remoteOK.com/remote-jobs/remote-shipping-receiving-and-inventory-clerks-turing-enterprise-inc-1138875",
+    "title": "Shipping Receiving and Inventory Clerks",
+    "company": "Turing Enterprise Inc.",
+    "tags": [
+      "design",
+      "education",
+      "coordinator",
+      "testing",
+      "web dev",
+      "exec",
+      "ops",
+      "full time",
+      "digital nomad"
+    ],
+    "salary_min": 0,
+    "salary_max": 0,
+    "location": "remote",
+    "description_snippet": "<p>Turing is looking for candidates with strong experience in logistics, manufacturing, and inventory management, particularly at the level expected for shipping or inventory clerks managing warehouse operations, materials handling, or production logistics in manufacturing enviro",
+    "posted_at": "2026-12-11T16:00:22+00:00",
+    "fetched_at": 1797129770,
+    "status": "new"
   }
 ]
