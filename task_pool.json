@@ -6993,5 +6993,69 @@
     "posted_at": "2026-12-11T16:00:22+00:00",
     "fetched_at": 1797129770,
     "status": "new"
+  },
+  {
+    "task_id": "remoteok-1138940",
+    "source": "remoteok",
+    "source_url": "https://remoteOK.com/remote-jobs/remote-cro-manager-e-commerce-a-evolve-digital-gmbh-1138940",
+    "title": "CRO Manager E Commerce Â",
+    "company": "Evolve Digital GmbH",
+    "tags": [
+      "exec",
+      "design",
+      "hr",
+      "copywriting",
+      "ecommerce",
+      "marketing",
+      "digital nomad"
+    ],
+    "salary_min": 0,
+    "salary_max": 0,
+    "location": "remote",
+    "description_snippet": "<img src=\"https://recruitee-main.s3.eu-central-1.amazonaws.com/uploads/yde53saa19/05-07_-_Company_-_Evolve_GmbH-9496.jpg\" /><p></p><p><strong><span>Du hast schon Onlineshops zum Wachsen gebracht und willst fÃ¼r Marken arbeiten, bei denen deine Entscheidungen spÃ¼rbar Umsatz beweg",
+    "posted_at": "2026-12-14T16:00:16+00:00",
+    "fetched_at": 1797382777,
+    "status": "new"
+  },
+  {
+    "task_id": "remoteok-1138937",
+    "source": "remoteok",
+    "source_url": "https://remoteOK.com/remote-jobs/remote-platform-engineer-kagi-1138937",
+    "title": "Platform Engineer",
+    "company": "Kagi",
+    "tags": [
+      "dev",
+      "engineer",
+      "programming",
+      "api"
+    ],
+    "salary_min": 90000,
+    "salary_max": 140000,
+    "location": "remote",
+    "description_snippet": "<h2><strong>About Kagi</strong></h2><p>Kagi is your companion for a better web. We're building a friendly internet where you can explore, learn, and interact with confidence - free from ads, tracking, and distractions. Kagi builds advanced, user-centric technology to empower you,",
+    "posted_at": "2026-12-14T15:17:14+00:00",
+    "fetched_at": 1797382777,
+    "status": "new"
+  },
+  {
+    "task_id": "remoteok-1138916",
+    "source": "remoteok",
+    "source_url": "https://remoteOK.com/remote-jobs/remote-current-openings-remote-raven-1138916",
+    "title": "Current Openings",
+    "company": "Remote Raven",
+    "tags": [
+      "design",
+      "customer support",
+      "accounting",
+      "marketing",
+      "digital nomad"
+    ],
+    "salary_min": 0,
+    "salary_max": 0,
+    "location": "remote",
+    "description_snippet": "At Remote Raven, we are all proud to work for a company that values integrity, creativity, and diversity. We invest in the professional development and communities of every team member. Our commitment is to foster a supportive culture and sincere relat... Remote Raven provides ta",
+    "posted_at": "2026-12-14T08:00:53+00:00",
+    "fetched_at": 1797382777,
+    "status": "new"
   }
 ]
