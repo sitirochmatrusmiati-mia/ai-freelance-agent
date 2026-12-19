@@ -7078,5 +7078,53 @@
     "posted_at": "2026-12-17T16:52:19+00:00",
     "fetched_at": 1797622678,
     "status": "new"
+  },
+  {
+    "task_id": "remoteok-1139117",
+    "source": "remoteok",
+    "source_url": "https://remoteOK.com/remote-jobs/remote-firearms-and-ammunition-specialist-prointegrate-1139117",
+    "title": "Firearms and Ammunition Specialist",
+    "company": "Prointegrate",
+    "tags": [
+      "hr",
+      "education",
+      "technical",
+      "customer support",
+      "testing",
+      "assembly",
+      "content writing",
+      "ops"
+    ],
+    "salary_min": 62400,
+    "salary_max": 195000,
+    "location": "remote",
+    "description_snippet": "<p>Role Title: Firearms and Ammunition Specialist</p><p></p><p>Role Type: Contractor</p><p></p><p>Location: Remote</p><p></p><p>Pay Range: $80.00-$250.00/hr</p><p></p><p>we are engaging Firearms and Ammunition Specialists to contribute expert knowledge to a customer-driven projec",
+    "posted_at": "2026-12-18T00:00:46+00:00",
+    "fetched_at": 1797655803,
+    "status": "new"
+  },
+  {
+    "task_id": "remoteok-1139116",
+    "source": "remoteok",
+    "source_url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-ai-enablement-ninjaone-1139116",
+    "title": "Senior Software Engineer AI Enablement",
+    "company": "NinjaOne",
+    "tags": [
+      "dev",
+      "design",
+      "customer support",
+      "exec",
+      "senior",
+      "ops",
+      "engineer",
+      "digital nomad"
+    ],
+    "salary_min": 0,
+    "salary_max": 0,
+    "location": "remote",
+    "description_snippet": "About us\nNinjaOne unifies IT to simplify work for nearly 40,000 customers in 140+ countries\n\nThe NinjaOne Unified IT Operations Platform delivers endpoint management, autonomous patching, backup, and remote access in a single console to improve efficiency, increase resilience, an",
+    "posted_at": "2026-12-18T00:00:40+00:00",
+    "fetched_at": 1797655803,
+    "status": "new"
   }
 ]
