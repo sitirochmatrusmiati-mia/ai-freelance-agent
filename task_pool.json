@@ -7126,5 +7126,28 @@
     "posted_at": "2026-12-18T00:00:40+00:00",
     "fetched_at": 1797655803,
     "status": "new"
+  },
+  {
+    "task_id": "remoteok-1139244",
+    "source": "remoteok",
+    "source_url": "https://remoteOK.com/remote-jobs/remote-advanced-support-lead-cloudbeds-1139244",
+    "title": "Advanced Support Lead",
+    "company": "Cloudbeds",
+    "tags": [
+      "technical",
+      "customer support",
+      "dev",
+      "exec",
+      "ops",
+      "engineer",
+      "digital nomad"
+    ],
+    "salary_min": 0,
+    "salary_max": 0,
+    "location": "remote",
+    "description_snippet": "What Makes Cloudbeds Unique\nAt Cloudbeds, we're not just building software, we're transforming hospitality. Our platform powers hotels across 150 countries, processing billions in bookings annually. From boutique properties to large hotel groups, we help hoteliers transform opera",
+    "posted_at": "2026-12-19T00:00:23+00:00",
+    "fetched_at": 1797731178,
+    "status": "new"
   }
 ]
