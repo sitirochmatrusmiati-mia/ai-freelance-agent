@@ -7173,5 +7173,25 @@
     "posted_at": "2026-12-21T16:00:09+00:00",
     "fetched_at": 1797966296,
     "status": "new"
+  },
+  {
+    "task_id": "remoteok-1139436",
+    "source": "remoteok",
+    "source_url": "https://remoteOK.com/remote-jobs/remote-video-editor-awe-inspired-1139436",
+    "title": "Video Editor",
+    "company": "Awe Inspired",
+    "tags": [
+      "design",
+      "video",
+      "social media",
+      "ecommerce"
+    ],
+    "salary_min": 30000,
+    "salary_max": 50000,
+    "location": "remote",
+    "description_snippet": "<h2>About the Role</h2><p>Awe Inspired is looking for a full-time, remote video editor based outside the US to help scale our video program as we create more content than ever across the brand. You'll edit everything from organic and paid social to long- and short-form video, PDP",
+    "posted_at": "2026-12-22T22:51:47+00:00",
+    "fetched_at": 1798078849,
+    "status": "new"
   }
 ]
