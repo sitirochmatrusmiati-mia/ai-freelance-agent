@@ -7193,5 +7193,55 @@
     "posted_at": "2026-12-22T22:51:47+00:00",
     "fetched_at": 1798078849,
     "status": "new"
+  },
+  {
+    "task_id": "remoteok-1139468",
+    "source": "remoteok",
+    "source_url": "https://remoteOK.com/remote-jobs/remote-work-from-home-csr-needed-urgently-6k-monthly-labottega-usa-1139468",
+    "title": "Work from Home CSR Needed Urgently $6k Monthly",
+    "company": "LaBottega USA",
+    "tags": [
+      "sales",
+      "customer support",
+      "virtual assistant"
+    ],
+    "salary_min": 200000,
+    "salary_max": 240000,
+    "location": "remote",
+    "description_snippet": "<p><strong>DO NOT APPLY IF YOU ARE NOT CURRENTLY LIVING IN THE UNITED STATES OF AMERICA.</strong></p><p><span style=\"text-decoration:underline;\">DO NOT APPLY IF YOU ARE NOT CURRENTLY LIVING IN THE UNITED STATES OF AMERICA.</span></p><div>La Bottega USA is looking for a customer-o",
+    "posted_at": "2026-12-23T16:19:41+00:00",
+    "fetched_at": 1798133828,
+    "status": "new"
+  },
+  {
+    "task_id": "remoteok-1139466",
+    "source": "remoteok",
+    "source_url": "https://remoteOK.com/remote-jobs/remote-it-security-lead-opsmill-1139466",
+    "title": "IT & Security Lead",
+    "company": "OpsMill",
+    "tags": [
+      "infosec",
+      "design",
+      "saas",
+      "education",
+      "technical",
+      "customer support",
+      "dev",
+      "exec",
+      "finance",
+      "cloud",
+      "admin",
+      "ops",
+      "engineer",
+      "part time",
+      "digital nomad"
+    ],
+    "salary_min": 0,
+    "salary_max": 0,
+    "location": "remote",
+    "description_snippet": "<h2>About OpsMill</h2><p style=\"min-height:1.5em\">OpsMill builds the foundation for infrastructure automation. With Infrahub at the core, network and infrastructure teams build the automation platform their business needs, and spend their engineering time on what is specific to t",
+    "posted_at": "2026-12-23T16:00:22+00:00",
+    "fetched_at": 1798133828,
+    "status": "new"
   }
 ]
