@@ -7282,5 +7282,32 @@
     "posted_at": "2026-12-26T00:00:04+00:00",
     "fetched_at": 1798331470,
     "status": "new"
+  },
+  {
+    "task_id": "remoteok-1139538",
+    "source": "remoteok",
+    "source_url": "https://remoteOK.com/remote-jobs/remote-content-orchestrator-mission-inbox-1139538",
+    "title": "Content Orchestrator",
+    "company": "Mission Inbox",
+    "tags": [
+      "design",
+      "saas",
+      "customer support",
+      "marketing",
+      "speech",
+      "video",
+      "exec",
+      "content writing",
+      "sales",
+      "full time",
+      "digital nomad"
+    ],
+    "salary_min": 24000,
+    "salary_max": 24000,
+    "location": "remote",
+    "description_snippet": "<p>The Opportunity</p><p>Mission Inbox gives companies their own dedicated email infrastructure, so their emails land in the inbox instead of spam. We check 50M+ emails every month, and our leadership team has plenty to say about it. We need someone to turn that knowledge into co",
+    "posted_at": "2026-12-27T00:00:09+00:00",
+    "fetched_at": 1798437124,
+    "status": "new"
   }
 ]
